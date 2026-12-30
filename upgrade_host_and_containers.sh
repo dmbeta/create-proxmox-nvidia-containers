@@ -13,7 +13,7 @@ fi
 
 # Upgrade Proxmox packages.
 pveupdate
-pveupgrade -y
+pveupgrade
 
 # Install headers for the current default Proxmox kernel.  pve-headers is a
 # transitional alias; proxmox-default-headers is the real metapackage.
